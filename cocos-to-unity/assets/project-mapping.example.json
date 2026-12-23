@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "source_format": "legacy-cc-node",
+  "component_guids": {},
+  "font": {
+    "guid": "1f61a3045ca384d658e06ced93fe9bc9",
+    "file_id": 12800000
+  },
+  "text": {
+    "best_fit": true,
+    "rich_text": false
+  },
+  "component_aliases": {},
+  "resources": {},
+  "prefab_scripts": {},
+  "script_conventions": {
+    "view_base": "ViewBase",
+    "initialize": "OnViewAwake",
+    "destroy": "OnViewDestroy",
+    "close": "CloseView",
+    "show": "OnShowView",
+    "event_send": "MessageManager.Instance.SendMessage",
+    "event_register": "MessageManager.Instance.RegisterMessage",
+    "event_remove": "MessageManager.Instance.RemoveMessageListener",
+    "storage": "CustomPrefesUtil",
+    "asset_loader": "YooAssets.LoadAssetAsync",
+    "async_style": "UniTask",
+    "tween": "DOTween"
+  },
+  "root_position": "preserve",
+  "allow_unique_filename_fallback": false
+}

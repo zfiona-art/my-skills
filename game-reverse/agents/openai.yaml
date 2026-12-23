@@ -1,0 +1,4 @@
+interface:
+  display_name: "game-reverse"
+  short_description: "用 REA 分析游戏包或链接，新建 Unity 工程并分批执行十八项验收"
+  default_prompt: "使用 $game-reverse 分析提供的游戏包或链接，按 game-refactor 规范参考 unity_frame_demo 新建 Unity 工程还原，边实现边验收，交付工程、差异和复测证据。"

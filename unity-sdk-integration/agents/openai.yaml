@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unity SDK 接入与验收"
+  short_description: "仅核对 Unity 当前目标平台的 SDK 依赖、导出工程、成品包和真机回调"
+  default_prompt: "使用 $unity-sdk-integration 按官方文档接入或检查当前项目的 SDK，仅验收当前目标平台，逐项核对依赖并给出验收证据。"

@@ -1,0 +1,27 @@
+{
+  "feature": "Mining Android 原生 Google Measurement + Tracking 示例，Base/Core 本地 AAR",
+  "modules": {
+    "com.kochava.measurement:google": "6.2.0",
+    "com.kochava.measurement:googletracking": "6.2.0",
+    "com.android.installreferrer:installreferrer": "2.2",
+    "com.google.android.gms:play-services-appset": "16.1.0",
+    "com.google.android.gms:play-services-ads-identifier": "18.2.0"
+  },
+  "direct": [
+    "com.kochava.measurement:google",
+    "com.kochava.measurement:googletracking",
+    "com.android.installreferrer:installreferrer",
+    "com.google.android.gms:play-services-appset",
+    "com.google.android.gms:play-services-ads-identifier"
+  ],
+  "classes": [
+    "com.kochava.measurement.base.Measurement",
+    "com.kochava.measurement.base.internal.ExecutedAdvancedInstructionListener",
+    "com.kochava.measurement.google.Google",
+    "com.kochava.measurement.googletracking.GoogleTracking",
+    "com.android.installreferrer.api.InstallReferrerClient",
+    "com.google.android.gms.appset.AppSet",
+    "com.google.android.gms.ads.identifier.AdvertisingIdClient"
+  ],
+  "permissions": ["com.google.android.gms.permission.AD_ID"]
+}

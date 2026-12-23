@@ -1,0 +1,4 @@
+interface:
+  display_name: "game-refactor"
+  short_description: "审计 Unity 工程并按十一阶段规划迁移和行为回归"
+  default_prompt: "使用 $game-refactor 先只读检查当前 Unity 工程，给出证据、迁移计划和验证方法。"

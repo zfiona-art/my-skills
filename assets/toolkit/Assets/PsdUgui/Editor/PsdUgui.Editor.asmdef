@@ -1,1 +1,0 @@
-{"name":"PsdUgui.Editor","rootNamespace":"PsdUgui.Editor","references":["PsdUgui.Runtime","Unity.ugui"],"includePlatforms":["Editor"]}
